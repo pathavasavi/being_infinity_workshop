@@ -32,9 +32,9 @@ function randomuser(){
         var username=document.getElementById("user-name");
         var usergen=document.getElementById("user-gender");
 
-        userimg.src=users[currid].image;
-        username.innerHTML=users[currid].name;
-        usergen.innerHTML=users[currid].gender;
+        userimg.src = data.results[0].picture.large;
+        username.innerHTML=data.results[0].name.first + " "+data.results[0].name.last;
+        usergen.innerHTML=data.results[0].gender;
     })
     .catch( function(err){
         console.log(err);
